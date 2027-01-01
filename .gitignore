@@ -1,0 +1,18 @@
+# Runtime artifacts (never commit)
+*.log
+mailbox/
+child-session.txt
+STOP
+screen.png
+*.dpapi
+*.result.tmp
+
+# Backup archives and old release packages (process files stay out of the repository)
+*.zip
+*.7z
+*.rar
+
+# Mailbox command scratch / test files
+*.json
+
+# Note: bin/*.exe are tracked on purpose - this is a no-compile release.
